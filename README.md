@@ -8,7 +8,7 @@
 
 - **完全离线**：安装与运行均不联网，已禁用统计、更新检查与发行说明拉取
 - **无需 Git**：`no-git` 配置，适合无 Git 环境
-- **一键安装**：提供 `install.bat` 与预置 wheels，支持仅 Python 3.12 的离线安装
+- **一键安装**：提供 `install.bat`，wheels 从 [Releases](https://github.com/qhdhao13/offline-aider/releases) 下载后离线安装；需 **Python 3.12.9**
 - **配置一次即可**：按说明执行两行 `setx` 并复制配置文件到用户主目录，之后任意目录输入 `aider` 即可运行
 
 ---
@@ -18,7 +18,7 @@
 | 项目 | 要求 |
 |------|------|
 | 系统 | Windows 10/11（64 位），含 LTSC |
-| Python | **仅支持 3.12**（本仓库提供 python-3.12-windows 安装包） |
+| Python | **仅支持 3.12.9**（Windows 64 位，请从 [Python 官网](https://www.python.org/downloads/release/python-3129/) 下载安装包） |
 | Ollama | 已安装并已拉取模型（如 `qwen3-vl:4b` 或 `qwen2.5-coder:7b`） |
 | Git | 不需要 |
 
@@ -35,9 +35,8 @@
 │   ├── 配置一次.txt             # 配置步骤（setx + 复制 .aider.conf.yml）
 │   ├── 使用说明.txt             # 完整使用与常见问题
 │   ├── .aider.conf.yml         # Aider 配置（复制到用户主目录）
-│   └── wheels/                 # 预置 .whl，供 pip 离线安装
-└── python-3.12-windows/        # Python 3.12 离线安装
-    ├── python-3.12.9-amd64.exe
+│   └── wheels/                 # 从 Releases 下载 wheels 压缩包解压至此，见 wheels/README.md
+└── python-3.12-windows/        # Python 3.12.9 说明（安装包需自行下载）
     └── 使用说明.txt
 ```
 
@@ -48,11 +47,12 @@
 ### 1. 准备离线电脑
 
 - 将本仓库**整个文件夹**复制到离线电脑（或 U 盘直接使用）。
-- 若本机没有 Python 3.12：进入 `python-3.12-windows`，运行 `python-3.12.9-amd64.exe`，安装时勾选 **Add Python to PATH**。
+- 若本机没有 **Python 3.12.9**：请从 [Python 3.12.9 官方页](https://www.python.org/downloads/release/python-3129/) 下载 Windows 64 位安装包，安装时勾选 **Add Python to PATH**。详见 `python-3.12-windows/使用说明.txt`。
 - 确保已安装 Ollama 并已拉取模型（需在可联网环境先执行 `ollama pull qwen3-vl:4b` 等，再将 Ollama 与模型拷到离线机）。
 
 ### 2. 安装 Aider
 
+- 从本仓库 [Releases](https://github.com/qhdhao13/offline-aider/releases) 下载 **wheels** 压缩包，解压到 `aider-offline-windows/wheels/`（使 `.whl` 文件直接位于该目录下）。若你已有完整 wheels 目录可跳过。
 - 进入 `aider-offline-windows`，双击运行 **install.bat**，等待出现「安装完成」。
 - 或在本目录打开 cmd，执行：
   ```bat

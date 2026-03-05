@@ -4,18 +4,18 @@
 
 【完全离线】本包为永远不联网的电脑设计：不需要 Git、不需要联网；已禁用统计与更新检查，安装与运行均不进行任何联网验证。
 
-【重要】仅支持 Python 3.12（Windows 64 位）。若离线电脑是 Python 3.14，须先安装 Python 3.12 再运行 install.bat（可与 3.14 共存）。本 U 盘已附带 python-3.12-windows 文件夹，内有 python-3.12.9-amd64.exe，拷到离线电脑安装时勾选 “Add Python to PATH”。
+【重要】仅支持 Python 3.12.9（Windows 64 位）。若离线电脑是 Python 3.14 等其它版本，须先安装 3.12.9 再运行 install.bat（可与 3.14 共存）。Python 3.12.9 安装包需自行从官网下载，见本仓库 python-3.12-windows 文件夹内使用说明。
 
 ============================================
 一、复制与自检
 ============================================
 • 将整个 “aider-offline-windows” 文件夹复制到离线电脑（或直接在 U 盘里用，不复制也可）。
-• 自检：本文件夹内应包含 install.bat、配置一次.txt、使用说明.txt、.aider.conf.yml、wheels 文件夹（约 108 个 .whl）。缺一请重新完整复制。
+• 自检：本文件夹内应包含 install.bat、配置一次.txt、使用说明.txt、.aider.conf.yml、wheels 文件夹。wheels 内需有约 108 个 .whl 文件（从本仓库 GitHub Releases 页面下载 wheels 压缩包解压到 wheels 目录）；缺一请按 wheels 文件夹内 README 说明下载或重新准备。
 
 ============================================
 二、环境要求
 ============================================
-• Python 3.12（必须）。无则用 U 盘 python-3.12-windows 中的安装包安装。
+• Python 3.12.9（必须）。请从 Python 官网下载 Windows 64 位安装包，见本仓库 python-3.12-windows 使用说明。
 • Ollama 已安装且已拉取模型 qwen3-vl:4b（未拉取需联网时运行一次 ollama pull qwen3-vl:4b）。
 • 使用前请先启动 Ollama。无需安装 Git。
 
