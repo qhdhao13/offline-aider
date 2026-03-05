@@ -1,0 +1,26 @@
+本文件夹内容
+================
+
+  python-3.12.9-amd64.exe — Python 3.12.9 官方 Windows 64 位安装包（约 25.6 MB）
+
+用途
+================
+
+  用于在离线 Windows 电脑上安装 Python 3.12，以便使用同 U 盘内“aider-offline-windows”离线包。
+  若您的离线电脑只有 Python 3.14，需先安装本 3.12 后再运行 aider 的 install.bat。
+
+安装步骤（在离线电脑上）
+================
+
+  1) 将本文件夹拷到离线电脑（或直接插 U 盘）。
+  2) 双击运行 python-3.12.9-amd64.exe。
+  3) 在安装界面务必勾选：
+     - “Add python.exe to PATH”（或 “Add Python to PATH”）
+     - 如有 “py launcher” 也建议勾选。
+  4) 安装完成后，再运行 U 盘内 aider-offline-windows 文件夹里的 install.bat。
+
+来源
+================
+
+  官方下载：https://www.python.org/downloads/release/python-3129/
+  文件：Windows installer (64-bit)，Recommended

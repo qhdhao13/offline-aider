@@ -1,0 +1,14 @@
+# Aider config: copy to user home as .aider.conf.yml
+# Local Ollama model
+model: ollama_chat/qwen3-vl:4b
+
+set-env:
+  - OLLAMA_API_BASE=http://127.0.0.1:11434
+  - PYTHONUTF8=1
+
+# Offline: no git, no analytics, no check-update
+no-git: true
+analytics-disable: true
+no-check-update: true
+no-show-release-notes: true
+no-show-model-warnings: true

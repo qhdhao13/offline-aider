@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+._*
+
+# Aider 会话历史（不纳入仓库）
+.aider.chat.history*
+.aider.input.history
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# 本地/临时
+*.log
+*.tmp
